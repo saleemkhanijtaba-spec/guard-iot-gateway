@@ -1,8 +1,4 @@
-# GUARD-E: guarded blockchain commitment for IoT gateways (embedded version)
-
-Code for "Guarded Online Scheduling of Blockchain Commitments in IoT Sensor Networks with Edge Computing: Embedded Software Design and Verification".
-
-**No physical board was used.** Timing comes from cycle bounds, static analysis and emulation (QEMU, Unicorn).
+# GUARD-E: guarded blockchain commitment for IoT gateways 
 
 | Folder | Content |
 |---|---|
