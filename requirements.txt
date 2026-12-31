@@ -1,0 +1,17 @@
+capstone==5.0.9
+cryptography==50.0.1
+eth-account==0.14.0
+eth-tester==0.14.0b1
+matplotlib==3.11.2
+numba==0.68.1
+numpy==2.5.3
+pandas==3.0.5
+py-evm==0.12.1b1
+pyelftools==0.33
+rlp==5.0.0
+scipy==1.18.1
+unicorn==2.1.4
+web3==8.0.0
+z3-solver==5.5.0.0
+passagemath-kissat
+scikit-learn==1.9.1

@@ -1,0 +1,47 @@
+{
+ "INTEL": {
+  "name": "Intel Berkeley Lab WSN (54 motes)",
+  "kind": "periodic, lossy",
+  "n": 58684,
+  "span_h": 16.643523039722222,
+  "rate_per_s": 0.9794267158585418,
+  "cv_interarrival": 4.935864647762782,
+  "n_sources": 52
+ },
+ "AMPDS-E": {
+  "name": "ampds_elec_b1e_1.csv",
+  "kind": "periodic 60 s",
+  "n": 99999,
+  "span_h": 1666.6333333333334,
+  "rate_per_s": 0.01666683333666673,
+  "cv_interarrival": 0.0,
+  "n_sources": 1
+ },
+ "AMPDS-W": {
+  "name": "ampds_water_whw_1.csv",
+  "kind": "event-driven (counter advance)",
+  "n": 6440,
+  "span_h": 1666.4166666666667,
+  "rate_per_s": 0.0010734943574869564,
+  "cv_interarrival": 2.9460235452793095,
+  "n_sources": 1
+ },
+ "KASTEREN": {
+  "name": "van Kasteren smart home (14 binary sensors)",
+  "kind": "event-driven",
+  "n": 2638,
+  "span_h": 666.7425,
+  "rate_per_s": 0.0010990416506789019,
+  "cv_interarrival": 7.539053646853877,
+  "n_sources": 14
+ },
+ "MIT": {
+  "name": "MIT home activity dataset, subject 1 (reed switches)",
+  "kind": "event-driven, bursty",
+  "n": 5001,
+  "span_h": 375.6769444444444,
+  "rate_per_s": 0.003697769286110924,
+  "cv_interarrival": 8.04417654371655,
+  "n_sources": 72
+ }
+}
