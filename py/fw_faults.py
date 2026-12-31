@@ -1,0 +1,7 @@
+"""17 fault types of the advisor.  P: unprivileged behind the MPU; U: privileged, same fault handler.  Protected runs also start the fault at three other times."""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from fw_run import *; import pandas as pd
+T = ('--minutes', 3, '--beta', 120, '--start', 43200)
+N = {0: 'none', 1: 'random advice', 2: 'endless loop', 14: 'endless valid kernel calls', 3: 'writes the budget', 4: 'erases the journal', 5: 'random memory writes', 6: 'stack overflow', 7: 'jump to invalid address', 8: 'forges an uplink message', 9: 'stops the system timer', 10: 'masks interrupts', 11: 'undefined instruction', 12: 'invalid kernel calls', 13: 'reads the signing key', 15: 'privileged pointers in valid calls', 16: 'asks the kernel for privileges', 17: 'loops but sleeps at every tick'}
+K = [(k, p, a) for k in N for p, a in ((1, 20), (0, 20), (1, 3), (1, 70), (1, 140)) if k or a == 20]
+r = many([((f'f{k}p{p}a{a}', T, (f'-DFAULT={k}', f'-DPROTECT={p}', f'-DAFTER={a}u')), dict(tmo=500 if p or k in (0, 1, 2, 3, 4, 5, 8, 13, 14, 15, 16, 17) else 60)) for k, p, a in K], 2)
+D = pd.DataFrame([dict(x, fault=N[k], protected=p, after=a) for (k, p, a), x in zip(K, r)]); D.to_csv(J + '/results/fw_faults.csv', index=False); print(D[['fault', 'protected', 'after', 'service_ok', 'budget_ok', 'log_ok', 'end', 'removed', 'stored', 'readings', 'roots_ok', 'tx', 'rogue', 'ratio', 'fatal', 'wait_max', 'adv_used']].to_string())
