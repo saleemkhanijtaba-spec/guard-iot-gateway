@@ -1,0 +1,10 @@
+{
+ "verify": 1562286,
+ "verify_cycles": 4044313,
+ "leaf": 97472,
+ "leaf_cycles": 130277,
+ "root": 189994,
+ "root_cycles": 253840,
+ "tx": 944780,
+ "tx_cycles": 1706756
+}

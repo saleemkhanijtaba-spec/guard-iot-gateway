@@ -1,0 +1,5 @@
+ok configurations 60 runs [30380, 39932] all recovered 
+no-spare-sector configurations 60 runs [30380, 39932] NOT detected 
+reading-tied-to-close-only configurations 60 runs [30380, 39932] detected (3, 120, 300000, 3) record of a batch that is not final erased
+erase-too-early configurations 60 runs [30380, 39932] NOT detected 
+erase-on-volatile-fact configurations 60 runs [30380, 39932] NOT detected 

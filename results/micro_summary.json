@@ -1,0 +1,55 @@
+{
+ "env": {
+  "python": "3.13.18",
+  "packages": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "pandas": "3.0.5",
+   "numba": "0.68.1",
+   "cryptography": "50.0.1",
+   "eth-account": "0.14.0",
+   "eth-tester": "0.14.0b1",
+   "py-evm": "0.12.1b1",
+   "web3": "8.0.0"
+  },
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cores": 2,
+  "os": "Linux-6.18.44-fc-v310-x86_64-with-glibc2.39",
+  "solc": "0.8.24 (solc-js, optimizer runs=200)"
+ },
+ "gas": {
+  "deploy_gas": 523796,
+  "code_bytes": 2176,
+  "anchor_gas_first": 91641,
+  "anchor_gas_steady": 74553,
+  "anchor_gas_min": 74529,
+  "anchor_gas_max": 74553,
+  "anchor_tx_bytes": 242
+ },
+ "cpu": {
+  "ed25519_sign": {
+   "median_us": 26.843850000000003,
+   "mean_us": 27.059712666666666,
+   "ci_lo": 26.4448585,
+   "ci_hi": 29.064180999999994
+  },
+  "ed25519_verify": {
+   "median_us": 86.52399,
+   "mean_us": 86.61786933333335,
+   "ci_lo": 85.1524455,
+   "ci_hi": 88.1644255
+  },
+  "leaf_sha256": {
+   "median_us": 0.276783,
+   "mean_us": 0.28490920000000003,
+   "ci_lo": 0.27449385000000004,
+   "ci_hi": 0.32434615
+  },
+  "tx_sign_secp256k1": {
+   "median_us": 1662.6365999999998,
+   "mean_us": 1666.9709666666665,
+   "ci_lo": 1630.83576,
+   "ci_hi": 1736.921045
+  }
+ }
+}

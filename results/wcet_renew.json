@@ -1,0 +1,17 @@
+{
+ "bin0": {
+  "b_guard": 3012,
+  "b_timer": 1701,
+  "b_advisor": 6300
+ },
+ "bin1": {
+  "b_guard": 4722,
+  "b_timer": 2672,
+  "b_advisor": 10924
+ },
+ "bin2": {
+  "b_guard": 6423,
+  "b_timer": 3638,
+  "b_advisor": 15548
+ }
+}

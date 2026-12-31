@@ -1,0 +1,3 @@
+exhaustive states 546512400
+random states 91839072
+steps of random runs 40072897 largest rise over the balance rule 20.000000 of 20

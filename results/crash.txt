@@ -1,0 +1,21 @@
+seeded fault no-void-word: exit 134 livelock
+seeded fault no-checksum: exit 134 mut_no-checksum: host/crash.c:42: run: Assertion `ok' failed.
+seeded fault no-reserve-at-all: exit 134 livelock
+seeded fault no-spare-sector: exit 0 
+seeded fault reading-tied-to-close-only: exit 134 record of a batch that is not final erased
+seeded fault erase-rule-removed: exit 134 record of a batch that is not final erased
+seeded fault erase-too-early: exit 0 
+seeded fault erase-on-volatile-fact: exit 0 
+seeded fault budget-not-restored: exit 134 mut_budget-not-restored: host/crash.c:57: run: Assertion `C <= B + full * 2 + 1e-9' failed.
+seeded fault no-replay-filter: exit 134 mut_no-replay-filter: host/crash.c:52: run: Assertion `!memcmp(h, c->root, 32)' failed.
+workload A: 16 KiB log, credit 2
+readings 150 batches 33 flash operations 5676
+single cuts 17010 all recovered; runs with a torn record 15194; runs with a repeated transaction 16423
+double cuts 43429 of 50000 all recovered; worst cost ratio 1.771; log-full events 0
+workload B: 12 KiB log, credit 20, large batches, slow finality
+readings 220 batches 14 flash operations 7368
+single cuts 22047 all recovered; runs with a torn record 19695; runs with a repeated transaction 14923
+double cuts 44821 of 50000 all recovered; worst cost ratio 16.204; log-full events 11032331
+readings 60 batches 13 flash operations 2312
+single cuts 6900 all recovered; runs with a torn record 6013; runs with a repeated transaction 6332
+double cuts 349 of 500 all recovered; worst cost ratio 2.498; log-full events 0

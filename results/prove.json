@@ -1,0 +1,72 @@
+[
+ {
+  "name": "start: the initial state satisfies the invariant",
+  "result": "proved",
+  "seconds": 0.01
+ },
+ {
+  "name": "waiting in budget, own batch heavier: slack stays >= 0 until the computed tick",
+  "result": "proved",
+  "seconds": 0.04
+ },
+ {
+  "name": "waiting in budget, own batch heavier: one tick later the slack would be negative",
+  "result": "proved",
+  "seconds": 0.01
+ },
+ {
+  "name": "waiting in budget, own batch not heavier: slack stays >= 0",
+  "result": "proved",
+  "seconds": 0.02
+ },
+ {
+  "name": "waiting out of budget: slack does not fall",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "shadow commit: afterwards the state is in budget",
+  "result": "proved",
+  "seconds": 0.02
+ },
+ {
+  "name": "after the shadow commit: slack stays >= 0 until the computed tick",
+  "result": "proved",
+  "seconds": 0.01
+ },
+ {
+  "name": "own commit in budget keeps the invariant",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "own commit together with the shadow keeps the invariant",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "a new reading keeps the invariant",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "shadow batches are balance batches: exposure at the commit is at least B",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "shadow batches overshoot by less than one tick of their weight",
+  "result": "proved",
+  "seconds": 0.0
+ },
+ {
+  "name": "any interval: own cost rises by at most credit x B more than the shadow cost",
+  "result": "proved",
+  "seconds": 0.02
+ },
+ {
+  "name": "the cap never raises the slack",
+  "result": "proved",
+  "seconds": 0.0
+ }
+]

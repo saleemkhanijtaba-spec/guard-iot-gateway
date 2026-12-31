@@ -1,0 +1,8 @@
+single cuts 2343 all recovered; runs with a torn record 2056; runs with a repeated transaction 2268
+double cuts 1707 of 2000 all recovered; worst cost ratio 1.545; log-full events 0
+single cuts 3348 all recovered; runs with a torn record 3002; runs with a repeated transaction 3259
+double cuts 1809 of 2000 all recovered; worst cost ratio 1.473; log-full events 0
+single cuts 1425 all recovered; runs with a torn record 1240; runs with a repeated transaction 1357
+double cuts 1597 of 2000 all recovered; worst cost ratio 1.824; log-full events 0
+single cuts 1831 all recovered; runs with a torn record 1627; runs with a repeated transaction 1582
+double cuts 1628 of 2000 all recovered; worst cost ratio 2.091; log-full events 195687

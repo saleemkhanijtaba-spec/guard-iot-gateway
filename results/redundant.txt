@@ -1,0 +1,5 @@
+sector openings 4636 refused by the second check 0 finality not durable 0 refused by the reserve 1
+sector openings 7311 refused by the second check 0 finality not durable 0 refused by the reserve 52458
+sector openings 5177 refused by the second check 0 finality not durable 0 refused by the reserve 35301
+sector openings 10269 refused by the second check 0 finality not durable 0 refused by the reserve 115575
+sector openings 8062 refused by the second check 0 finality not durable 0 refused by the reserve 78698

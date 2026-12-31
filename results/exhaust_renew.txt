@@ -1,0 +1,36 @@
+credit 1 renewal after 1
+exhaustive states 29408400
+random states 17617648
+steps of random runs 40083632 largest rise over the balance rule 1.000000 of 1
+credit 1 renewal after 3
+exhaustive states 29408400
+random states 17617648
+steps of random runs 40083632 largest rise over the balance rule 1.000000 of 1
+credit 1 renewal after 7
+exhaustive states 29408400
+random states 17617648
+steps of random runs 40083632 largest rise over the balance rule 1.000000 of 1
+credit 2 renewal after 1
+exhaustive states 56624400
+random states 32053653
+steps of random runs 40255955 largest rise over the balance rule 2.000000 of 2
+credit 2 renewal after 3
+exhaustive states 56624400
+random states 32053653
+steps of random runs 40093719 largest rise over the balance rule 2.000000 of 2
+credit 2 renewal after 7
+exhaustive states 56624400
+random states 32053653
+steps of random runs 40124033 largest rise over the balance rule 2.000000 of 2
+credit 20 renewal after 1
+exhaustive states 546512400
+random states 91841529
+steps of random runs 40199677 largest rise over the balance rule 19.999769 of 20
+credit 20 renewal after 3
+exhaustive states 546512400
+random states 91841529
+steps of random runs 40156596 largest rise over the balance rule 20.000000 of 20
+credit 20 renewal after 7
+exhaustive states 546512400
+random states 91841529
+steps of random runs 40187078 largest rise over the balance rule 20.000000 of 20

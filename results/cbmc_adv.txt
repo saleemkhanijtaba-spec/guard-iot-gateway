@@ -1,0 +1,1180 @@
+**** WARNING: Use --unwinding-assertions to obtain sound verification results
+CBMC version 5.95.1 (cbmc-5.95.1) 64-bit x86_64 linux
+Parsing verify/cbmc_guard.c
+Parsing fw/guard.c
+Parsing fw/advisor.c
+Converting
+Type-checking advisor
+Type-checking cbmc_guard
+Type-checking guard
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Running with 8 object bits, 56 offset bits (default)
+Starting Bounded Model Checking
+Unwinding loop main.0 iteration 1 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 2 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 3 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 4 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 5 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 6 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 7 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 8 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 9 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 10 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 11 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 12 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 13 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 14 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 15 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 16 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 17 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 18 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 19 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 20 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 21 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 22 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 23 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 24 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 25 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 26 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 27 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 28 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop main.0 iteration 29 file verify/cbmc_guard.c line 19 function main thread 0
+Unwinding loop advisor_arrive.0 iteration 1 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 2 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 3 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 4 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 5 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 6 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 7 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 8 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 9 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 10 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 11 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 12 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 13 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 14 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 15 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.0 iteration 16 file fw/advisor.c line 26 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 1 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 2 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 3 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 4 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 5 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 6 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 7 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 8 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 9 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 10 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 11 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 12 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 13 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 14 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 15 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 16 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 17 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 18 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 19 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 20 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 21 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 22 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 23 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 24 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 25 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 26 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 27 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 28 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_arrive.1 iteration 29 file fw/advisor.c line 28 function advisor_arrive thread 0
+Unwinding loop advisor_propose.0 iteration 1 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 2 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 3 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 4 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 5 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 6 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 7 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 8 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 9 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 10 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 11 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 12 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 13 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 14 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 15 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 16 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 17 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 18 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 19 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 20 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 21 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 22 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 23 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 24 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 25 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 26 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 27 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 28 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop advisor_propose.0 iteration 29 file fw/advisor.c line 50 function advisor_propose thread 0
+Unwinding loop main.1 iteration 1 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 2 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 3 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 4 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 5 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 6 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 7 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 8 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 9 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 10 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 11 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 12 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 13 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 14 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 15 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 16 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 17 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 18 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 19 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 20 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 21 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 22 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 23 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 24 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 25 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 26 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 27 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 28 file verify/cbmc_guard.c line 21 function main thread 0
+Unwinding loop main.1 iteration 29 file verify/cbmc_guard.c line 21 function main thread 0
+Runtime Symex: 0.904616s
+size of program expression: 4881 steps
+simple slicing removed 12 assignments
+Generated 4857 VCC(s), 93 remaining after simplification
+Runtime Postprocess Equation: 0.000566927s
+Passing problem to propositional reduction
+converting SSA
+Runtime Convert SSA: 0.256466s
+Running propositional reduction
+Post-processing
+Runtime Post-process: 3.287e-06s
+Solving with External SAT solver
+Writing temporary CNF
+Invoking SAT solver
+Solver returned code: 20
+result:UNSATISFIABLE
+Runtime Solver: 2.21919s
+Runtime decision procedure: 2.47602s
+
+** Results:
+fw/advisor.c function advisor_arrive
+[advisor_arrive.pointer_dereference.1] line 23 dereference failure: pointer NULL in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.2] line 23 dereference failure: pointer invalid in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.3] line 23 dereference failure: deallocated dynamic object in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.4] line 23 dereference failure: dead object in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.5] line 23 dereference failure: pointer outside object bounds in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.6] line 23 dereference failure: invalid integer address in a->beta: SUCCESS
+[advisor_arrive.pointer_dereference.7] line 24 dereference failure: pointer NULL in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.8] line 24 dereference failure: pointer invalid in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.9] line 24 dereference failure: deallocated dynamic object in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.10] line 24 dereference failure: dead object in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.11] line 24 dereference failure: pointer outside object bounds in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.12] line 24 dereference failure: invalid integer address in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.13] line 24 dereference failure: pointer NULL in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.14] line 24 dereference failure: pointer invalid in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.15] line 24 dereference failure: deallocated dynamic object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.16] line 24 dereference failure: dead object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.17] line 24 dereference failure: pointer outside object bounds in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.18] line 24 dereference failure: invalid integer address in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.19] line 25 dereference failure: pointer NULL in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.20] line 25 dereference failure: pointer invalid in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.21] line 25 dereference failure: deallocated dynamic object in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.22] line 25 dereference failure: dead object in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.23] line 25 dereference failure: pointer outside object bounds in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.24] line 25 dereference failure: invalid integer address in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.25] line 27 dereference failure: pointer NULL in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.26] line 27 dereference failure: pointer invalid in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.27] line 27 dereference failure: deallocated dynamic object in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.28] line 27 dereference failure: dead object in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.29] line 27 dereference failure: pointer outside object bounds in a->acc: SUCCESS
+[advisor_arrive.pointer_dereference.30] line 27 dereference failure: invalid integer address in a->acc: SUCCESS
+[advisor_arrive.array_bounds.1] line 30 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.31] line 30 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.32] line 30 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.33] line 30 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.34] line 30 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.35] line 30 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.36] line 30 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.array_bounds.2] line 31 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.3] line 31 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.37] line 31 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.38] line 31 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.39] line 31 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.40] line 31 dereference failure: dead object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.41] line 31 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.42] line 31 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.43] line 31 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.44] line 31 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.45] line 31 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.46] line 31 dereference failure: dead object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.47] line 31 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.48] line 31 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_arrive.array_bounds.4] line 32 array.first dynamic object upper bound in a->first[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.49] line 32 dereference failure: pointer NULL in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.50] line 32 dereference failure: pointer invalid in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.51] line 32 dereference failure: deallocated dynamic object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.52] line 32 dereference failure: dead object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.53] line 32 dereference failure: pointer outside object bounds in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.54] line 32 dereference failure: invalid integer address in a->first: SUCCESS
+[advisor_arrive.array_bounds.5] line 33 array.first dynamic object upper bound in a->first[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.55] line 33 dereference failure: pointer NULL in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.56] line 33 dereference failure: pointer invalid in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.57] line 33 dereference failure: deallocated dynamic object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.58] line 33 dereference failure: dead object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.59] line 33 dereference failure: pointer outside object bounds in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.60] line 33 dereference failure: invalid integer address in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.61] line 33 dereference failure: pointer NULL in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.62] line 33 dereference failure: pointer invalid in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.63] line 33 dereference failure: deallocated dynamic object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.64] line 33 dereference failure: dead object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.65] line 33 dereference failure: pointer outside object bounds in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.66] line 33 dereference failure: invalid integer address in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.67] line 33 dereference failure: pointer NULL in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.68] line 33 dereference failure: pointer invalid in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.69] line 33 dereference failure: deallocated dynamic object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.70] line 33 dereference failure: dead object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.71] line 33 dereference failure: pointer outside object bounds in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.72] line 33 dereference failure: invalid integer address in a->last: SUCCESS
+[advisor_arrive.array_bounds.6] line 36 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.73] line 36 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.74] line 36 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.75] line 36 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.76] line 36 dereference failure: dead object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.77] line 36 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.78] line 36 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_arrive.array_bounds.7] line 37 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.8] line 37 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.9] line 37 array.n dynamic object upper bound in a->n[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.10] line 37 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.79] line 37 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.80] line 37 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.81] line 37 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.82] line 37 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.83] line 37 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.84] line 37 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.85] line 37 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.86] line 37 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.87] line 37 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.88] line 37 dereference failure: dead object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.89] line 37 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.90] line 37 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.91] line 37 dereference failure: pointer NULL in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.92] line 37 dereference failure: pointer invalid in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.93] line 37 dereference failure: deallocated dynamic object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.94] line 37 dereference failure: dead object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.95] line 37 dereference failure: pointer outside object bounds in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.96] line 37 dereference failure: invalid integer address in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.97] line 37 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.98] line 37 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.99] line 37 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.100] line 37 dereference failure: dead object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.101] line 37 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.102] line 37 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_arrive.array_bounds.11] line 39 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.12] line 39 array 'DEC' upper bound in DEC[(signed long int)k]: SUCCESS
+[advisor_arrive.pointer_dereference.103] line 39 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.104] line 39 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.105] line 39 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.106] line 39 dereference failure: dead object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.107] line 39 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.108] line 39 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_arrive.array_bounds.13] line 40 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.14] line 40 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.15] line 40 array.first dynamic object upper bound in a->first[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.109] line 40 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.110] line 40 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.111] line 40 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.112] line 40 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.113] line 40 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.114] line 40 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.115] line 40 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.116] line 40 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.117] line 40 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.118] line 40 dereference failure: dead object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.119] line 40 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.120] line 40 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.121] line 40 dereference failure: pointer NULL in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.122] line 40 dereference failure: pointer invalid in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.123] line 40 dereference failure: deallocated dynamic object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.124] line 40 dereference failure: dead object in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.125] line 40 dereference failure: pointer outside object bounds in a->first: SUCCESS
+[advisor_arrive.pointer_dereference.126] line 40 dereference failure: invalid integer address in a->first: SUCCESS
+[advisor_arrive.array_bounds.16] line 41 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.127] line 41 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.128] line 41 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.129] line 41 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.130] line 41 dereference failure: dead object in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.131] line 41 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_arrive.pointer_dereference.132] line 41 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_arrive.array_bounds.17] line 42 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.18] line 42 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.133] line 42 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.134] line 42 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.135] line 42 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.136] line 42 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.137] line 42 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.138] line 42 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.139] line 42 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.140] line 42 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.141] line 42 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.142] line 42 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.143] line 42 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.144] line 42 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.array_bounds.19] line 43 array.n dynamic object upper bound in a->n[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.20] line 43 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.21] line 43 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_arrive.array_bounds.22] line 43 array.n dynamic object upper bound in a->n[(signed long int)j]: SUCCESS
+[advisor_arrive.pointer_dereference.145] line 43 dereference failure: pointer NULL in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.146] line 43 dereference failure: pointer invalid in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.147] line 43 dereference failure: deallocated dynamic object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.148] line 43 dereference failure: dead object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.149] line 43 dereference failure: pointer outside object bounds in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.150] line 43 dereference failure: invalid integer address in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.151] line 43 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.152] line 43 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.153] line 43 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.154] line 43 dereference failure: dead object in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.155] line 43 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.156] line 43 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_arrive.pointer_dereference.157] line 43 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.158] line 43 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.159] line 43 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.160] line 43 dereference failure: dead object in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.161] line 43 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.162] line 43 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_arrive.pointer_dereference.163] line 43 dereference failure: pointer NULL in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.164] line 43 dereference failure: pointer invalid in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.165] line 43 dereference failure: deallocated dynamic object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.166] line 43 dereference failure: dead object in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.167] line 43 dereference failure: pointer outside object bounds in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.168] line 43 dereference failure: invalid integer address in a->n: SUCCESS
+[advisor_arrive.pointer_dereference.169] line 45 dereference failure: pointer NULL in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.170] line 45 dereference failure: pointer invalid in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.171] line 45 dereference failure: deallocated dynamic object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.172] line 45 dereference failure: dead object in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.173] line 45 dereference failure: pointer outside object bounds in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.174] line 45 dereference failure: invalid integer address in a->last: SUCCESS
+[advisor_arrive.pointer_dereference.175] line 45 dereference failure: pointer NULL in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.176] line 45 dereference failure: pointer invalid in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.177] line 45 dereference failure: deallocated dynamic object in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.178] line 45 dereference failure: dead object in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.179] line 45 dereference failure: pointer outside object bounds in a->any: SUCCESS
+[advisor_arrive.pointer_dereference.180] line 45 dereference failure: invalid integer address in a->any: SUCCESS
+
+fw/advisor.c function advisor_init
+[advisor_init.array_bounds.1] line 18 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_init.array_bounds.2] line 18 array.n dynamic object upper bound in a->n[(signed long int)j]: SUCCESS
+[advisor_init.array_bounds.3] line 18 array.W dynamic object upper bound in a->W[(signed long int)j]: SUCCESS
+[advisor_init.array_bounds.4] line 18 array.A dynamic object upper bound in a->A[(signed long int)j]: SUCCESS
+[advisor_init.array_bounds.5] line 18 array.first dynamic object upper bound in a->first[(signed long int)j]: SUCCESS
+[advisor_init.pointer_dereference.1] line 18 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_init.pointer_dereference.2] line 18 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_init.pointer_dereference.3] line 18 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_init.pointer_dereference.4] line 18 dereference failure: dead object in a->C: SUCCESS
+[advisor_init.pointer_dereference.5] line 18 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_init.pointer_dereference.6] line 18 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_init.pointer_dereference.7] line 18 dereference failure: pointer NULL in a->n: SUCCESS
+[advisor_init.pointer_dereference.8] line 18 dereference failure: pointer invalid in a->n: SUCCESS
+[advisor_init.pointer_dereference.9] line 18 dereference failure: deallocated dynamic object in a->n: SUCCESS
+[advisor_init.pointer_dereference.10] line 18 dereference failure: dead object in a->n: SUCCESS
+[advisor_init.pointer_dereference.11] line 18 dereference failure: pointer outside object bounds in a->n: SUCCESS
+[advisor_init.pointer_dereference.12] line 18 dereference failure: invalid integer address in a->n: SUCCESS
+[advisor_init.pointer_dereference.13] line 18 dereference failure: pointer NULL in a->W: SUCCESS
+[advisor_init.pointer_dereference.14] line 18 dereference failure: pointer invalid in a->W: SUCCESS
+[advisor_init.pointer_dereference.15] line 18 dereference failure: deallocated dynamic object in a->W: SUCCESS
+[advisor_init.pointer_dereference.16] line 18 dereference failure: dead object in a->W: SUCCESS
+[advisor_init.pointer_dereference.17] line 18 dereference failure: pointer outside object bounds in a->W: SUCCESS
+[advisor_init.pointer_dereference.18] line 18 dereference failure: invalid integer address in a->W: SUCCESS
+[advisor_init.pointer_dereference.19] line 18 dereference failure: pointer NULL in a->A: SUCCESS
+[advisor_init.pointer_dereference.20] line 18 dereference failure: pointer invalid in a->A: SUCCESS
+[advisor_init.pointer_dereference.21] line 18 dereference failure: deallocated dynamic object in a->A: SUCCESS
+[advisor_init.pointer_dereference.22] line 18 dereference failure: dead object in a->A: SUCCESS
+[advisor_init.pointer_dereference.23] line 18 dereference failure: pointer outside object bounds in a->A: SUCCESS
+[advisor_init.pointer_dereference.24] line 18 dereference failure: invalid integer address in a->A: SUCCESS
+[advisor_init.pointer_dereference.25] line 18 dereference failure: pointer NULL in a->first: SUCCESS
+[advisor_init.pointer_dereference.26] line 18 dereference failure: pointer invalid in a->first: SUCCESS
+[advisor_init.pointer_dereference.27] line 18 dereference failure: deallocated dynamic object in a->first: SUCCESS
+[advisor_init.pointer_dereference.28] line 18 dereference failure: dead object in a->first: SUCCESS
+[advisor_init.pointer_dereference.29] line 18 dereference failure: pointer outside object bounds in a->first: SUCCESS
+[advisor_init.pointer_dereference.30] line 18 dereference failure: invalid integer address in a->first: SUCCESS
+[advisor_init.pointer_dereference.31] line 19 dereference failure: pointer NULL in a->last: SUCCESS
+[advisor_init.pointer_dereference.32] line 19 dereference failure: pointer invalid in a->last: SUCCESS
+[advisor_init.pointer_dereference.33] line 19 dereference failure: deallocated dynamic object in a->last: SUCCESS
+[advisor_init.pointer_dereference.34] line 19 dereference failure: dead object in a->last: SUCCESS
+[advisor_init.pointer_dereference.35] line 19 dereference failure: pointer outside object bounds in a->last: SUCCESS
+[advisor_init.pointer_dereference.36] line 19 dereference failure: invalid integer address in a->last: SUCCESS
+[advisor_init.pointer_dereference.37] line 19 dereference failure: pointer NULL in a->beta: SUCCESS
+[advisor_init.pointer_dereference.38] line 19 dereference failure: pointer invalid in a->beta: SUCCESS
+[advisor_init.pointer_dereference.39] line 19 dereference failure: deallocated dynamic object in a->beta: SUCCESS
+[advisor_init.pointer_dereference.40] line 19 dereference failure: dead object in a->beta: SUCCESS
+[advisor_init.pointer_dereference.41] line 19 dereference failure: pointer outside object bounds in a->beta: SUCCESS
+[advisor_init.pointer_dereference.42] line 19 dereference failure: invalid integer address in a->beta: SUCCESS
+[advisor_init.pointer_dereference.43] line 19 dereference failure: pointer NULL in a->acc: SUCCESS
+[advisor_init.pointer_dereference.44] line 19 dereference failure: pointer invalid in a->acc: SUCCESS
+[advisor_init.pointer_dereference.45] line 19 dereference failure: deallocated dynamic object in a->acc: SUCCESS
+[advisor_init.pointer_dereference.46] line 19 dereference failure: dead object in a->acc: SUCCESS
+[advisor_init.pointer_dereference.47] line 19 dereference failure: pointer outside object bounds in a->acc: SUCCESS
+[advisor_init.pointer_dereference.48] line 19 dereference failure: invalid integer address in a->acc: SUCCESS
+[advisor_init.pointer_dereference.49] line 19 dereference failure: pointer NULL in a->e: SUCCESS
+[advisor_init.pointer_dereference.50] line 19 dereference failure: pointer invalid in a->e: SUCCESS
+[advisor_init.pointer_dereference.51] line 19 dereference failure: deallocated dynamic object in a->e: SUCCESS
+[advisor_init.pointer_dereference.52] line 19 dereference failure: dead object in a->e: SUCCESS
+[advisor_init.pointer_dereference.53] line 19 dereference failure: pointer outside object bounds in a->e: SUCCESS
+[advisor_init.pointer_dereference.54] line 19 dereference failure: invalid integer address in a->e: SUCCESS
+[advisor_init.pointer_dereference.55] line 19 dereference failure: pointer NULL in a->any: SUCCESS
+[advisor_init.pointer_dereference.56] line 19 dereference failure: pointer invalid in a->any: SUCCESS
+[advisor_init.pointer_dereference.57] line 19 dereference failure: deallocated dynamic object in a->any: SUCCESS
+[advisor_init.pointer_dereference.58] line 19 dereference failure: dead object in a->any: SUCCESS
+[advisor_init.pointer_dereference.59] line 19 dereference failure: pointer outside object bounds in a->any: SUCCESS
+[advisor_init.pointer_dereference.60] line 19 dereference failure: invalid integer address in a->any: SUCCESS
+
+fw/advisor.c function advisor_propose
+[advisor_propose.pointer_dereference.1] line 49 dereference failure: pointer NULL in a->e: SUCCESS
+[advisor_propose.pointer_dereference.2] line 49 dereference failure: pointer invalid in a->e: SUCCESS
+[advisor_propose.pointer_dereference.3] line 49 dereference failure: deallocated dynamic object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.4] line 49 dereference failure: dead object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.5] line 49 dereference failure: pointer outside object bounds in a->e: SUCCESS
+[advisor_propose.pointer_dereference.6] line 49 dereference failure: invalid integer address in a->e: SUCCESS
+[advisor_propose.array_bounds.1] line 50 array.C dynamic object upper bound in a->C[(signed long int)j]: SUCCESS
+[advisor_propose.array_bounds.2] line 50 array.C dynamic object upper bound in a->C[(signed long int)b]: SUCCESS
+[advisor_propose.pointer_dereference.7] line 50 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_propose.pointer_dereference.8] line 50 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_propose.pointer_dereference.9] line 50 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_propose.pointer_dereference.10] line 50 dereference failure: dead object in a->C: SUCCESS
+[advisor_propose.pointer_dereference.11] line 50 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_propose.pointer_dereference.12] line 50 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_propose.array_bounds.3] line 51 array.C dynamic object upper bound in a->C[(signed long int)b]: SUCCESS
+[advisor_propose.array_bounds.4] line 51 array.C dynamic object upper bound in a->C[(signed long int)a->e]: SUCCESS
+[advisor_propose.pointer_dereference.13] line 51 dereference failure: pointer NULL in a->C: SUCCESS
+[advisor_propose.pointer_dereference.14] line 51 dereference failure: pointer invalid in a->C: SUCCESS
+[advisor_propose.pointer_dereference.15] line 51 dereference failure: deallocated dynamic object in a->C: SUCCESS
+[advisor_propose.pointer_dereference.16] line 51 dereference failure: dead object in a->C: SUCCESS
+[advisor_propose.pointer_dereference.17] line 51 dereference failure: pointer outside object bounds in a->C: SUCCESS
+[advisor_propose.pointer_dereference.18] line 51 dereference failure: invalid integer address in a->C: SUCCESS
+[advisor_propose.pointer_dereference.19] line 51 dereference failure: pointer NULL in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.20] line 51 dereference failure: pointer invalid in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.21] line 51 dereference failure: deallocated dynamic object in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.22] line 51 dereference failure: dead object in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.23] line 51 dereference failure: pointer outside object bounds in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.24] line 51 dereference failure: invalid integer address in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.25] line 51 dereference failure: pointer NULL in a->e: SUCCESS
+[advisor_propose.pointer_dereference.26] line 51 dereference failure: pointer invalid in a->e: SUCCESS
+[advisor_propose.pointer_dereference.27] line 51 dereference failure: deallocated dynamic object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.28] line 51 dereference failure: dead object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.29] line 51 dereference failure: pointer outside object bounds in a->e: SUCCESS
+[advisor_propose.pointer_dereference.30] line 51 dereference failure: invalid integer address in a->e: SUCCESS
+[advisor_propose.pointer_dereference.31] line 52 dereference failure: pointer NULL in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.32] line 52 dereference failure: pointer invalid in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.33] line 52 dereference failure: deallocated dynamic object in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.34] line 52 dereference failure: dead object in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.35] line 52 dereference failure: pointer outside object bounds in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.36] line 52 dereference failure: invalid integer address in a->beta: SUCCESS
+[advisor_propose.pointer_dereference.37] line 52 dereference failure: pointer NULL in a->e: SUCCESS
+[advisor_propose.pointer_dereference.38] line 52 dereference failure: pointer invalid in a->e: SUCCESS
+[advisor_propose.pointer_dereference.39] line 52 dereference failure: deallocated dynamic object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.40] line 52 dereference failure: dead object in a->e: SUCCESS
+[advisor_propose.pointer_dereference.41] line 52 dereference failure: pointer outside object bounds in a->e: SUCCESS
+[advisor_propose.pointer_dereference.42] line 52 dereference failure: invalid integer address in a->e: SUCCESS
+[advisor_propose.pointer_dereference.43] line 52 dereference failure: pointer NULL in *out: SUCCESS
+[advisor_propose.pointer_dereference.44] line 52 dereference failure: pointer invalid in *out: SUCCESS
+[advisor_propose.pointer_dereference.45] line 52 dereference failure: deallocated dynamic object in *out: SUCCESS
+[advisor_propose.pointer_dereference.46] line 52 dereference failure: dead object in *out: SUCCESS
+[advisor_propose.pointer_dereference.47] line 52 dereference failure: pointer outside object bounds in *out: SUCCESS
+[advisor_propose.pointer_dereference.48] line 52 dereference failure: invalid integer address in *out: SUCCESS
+
+fw/advisor.c function advisor_rule
+[advisor_rule.undefined-shift.1] line 10 shift distance too large in beta >> (unsigned int)4 - j: SUCCESS
+[advisor_rule.undefined-shift.2] line 12 shift distance too large in 1u << j - (unsigned int)5: SUCCESS
+[advisor_rule.undefined-shift.3] line 13 shift distance too large in beta >> j - (unsigned int)16: SUCCESS
+
+fw/guard.c function advance
+[advance.pointer_dereference.1] line 19 dereference failure: pointer NULL in g->Ws: SUCCESS
+[advance.pointer_dereference.2] line 19 dereference failure: pointer invalid in g->Ws: SUCCESS
+[advance.pointer_dereference.3] line 19 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[advance.pointer_dereference.4] line 19 dereference failure: dead object in g->Ws: SUCCESS
+[advance.pointer_dereference.5] line 19 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[advance.pointer_dereference.6] line 19 dereference failure: invalid integer address in g->Ws: SUCCESS
+[advance.overflow.1] line 21 arithmetic overflow on signed + in g->s + (int64_t)g->beta: SUCCESS
+[advance.pointer_dereference.7] line 21 dereference failure: pointer NULL in g->s: SUCCESS
+[advance.pointer_dereference.8] line 21 dereference failure: pointer invalid in g->s: SUCCESS
+[advance.pointer_dereference.9] line 21 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[advance.pointer_dereference.10] line 21 dereference failure: dead object in g->s: SUCCESS
+[advance.pointer_dereference.11] line 21 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[advance.pointer_dereference.12] line 21 dereference failure: invalid integer address in g->s: SUCCESS
+[advance.pointer_dereference.13] line 21 dereference failure: pointer NULL in g->beta: SUCCESS
+[advance.pointer_dereference.14] line 21 dereference failure: pointer invalid in g->beta: SUCCESS
+[advance.pointer_dereference.15] line 21 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[advance.pointer_dereference.16] line 21 dereference failure: dead object in g->beta: SUCCESS
+[advance.pointer_dereference.17] line 21 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[advance.pointer_dereference.18] line 21 dereference failure: invalid integer address in g->beta: SUCCESS
+[advance.pointer_dereference.19] line 21 dereference failure: pointer NULL in g->s: SUCCESS
+[advance.pointer_dereference.20] line 21 dereference failure: pointer invalid in g->s: SUCCESS
+[advance.pointer_dereference.21] line 21 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[advance.pointer_dereference.22] line 21 dereference failure: dead object in g->s: SUCCESS
+[advance.pointer_dereference.23] line 21 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[advance.pointer_dereference.24] line 21 dereference failure: invalid integer address in g->s: SUCCESS
+[advance.pointer_dereference.25] line 21 dereference failure: pointer NULL in g->As: SUCCESS
+[advance.pointer_dereference.26] line 21 dereference failure: pointer invalid in g->As: SUCCESS
+[advance.pointer_dereference.27] line 21 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[advance.pointer_dereference.28] line 21 dereference failure: dead object in g->As: SUCCESS
+[advance.pointer_dereference.29] line 21 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[advance.pointer_dereference.30] line 21 dereference failure: invalid integer address in g->As: SUCCESS
+[advance.pointer_dereference.31] line 21 dereference failure: pointer NULL in g->Ws: SUCCESS
+[advance.pointer_dereference.32] line 21 dereference failure: pointer invalid in g->Ws: SUCCESS
+[advance.pointer_dereference.33] line 21 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[advance.pointer_dereference.34] line 21 dereference failure: dead object in g->Ws: SUCCESS
+[advance.pointer_dereference.35] line 21 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[advance.pointer_dereference.36] line 21 dereference failure: invalid integer address in g->Ws: SUCCESS
+[advance.pointer_dereference.37] line 21 dereference failure: pointer NULL in g->dB: SUCCESS
+[advance.pointer_dereference.38] line 21 dereference failure: pointer invalid in g->dB: SUCCESS
+[advance.pointer_dereference.39] line 21 dereference failure: deallocated dynamic object in g->dB: SUCCESS
+[advance.pointer_dereference.40] line 21 dereference failure: dead object in g->dB: SUCCESS
+[advance.pointer_dereference.41] line 21 dereference failure: pointer outside object bounds in g->dB: SUCCESS
+[advance.pointer_dereference.42] line 21 dereference failure: invalid integer address in g->dB: SUCCESS
+[advance.pointer_dereference.43] line 21 dereference failure: pointer NULL in g->beta: SUCCESS
+[advance.pointer_dereference.44] line 21 dereference failure: pointer invalid in g->beta: SUCCESS
+[advance.pointer_dereference.45] line 21 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[advance.pointer_dereference.46] line 21 dereference failure: dead object in g->beta: SUCCESS
+[advance.pointer_dereference.47] line 21 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[advance.pointer_dereference.48] line 21 dereference failure: invalid integer address in g->beta: SUCCESS
+
+fw/guard.c function asked
+[asked.pointer_dereference.1] line 35 dereference failure: pointer NULL in g->want: SUCCESS
+[asked.pointer_dereference.2] line 35 dereference failure: pointer invalid in g->want: SUCCESS
+[asked.pointer_dereference.3] line 35 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[asked.pointer_dereference.4] line 35 dereference failure: dead object in g->want: SUCCESS
+[asked.pointer_dereference.5] line 35 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[asked.pointer_dereference.6] line 35 dereference failure: invalid integer address in g->want: SUCCESS
+[asked.pointer_dereference.7] line 35 dereference failure: pointer NULL in g->A: SUCCESS
+[asked.pointer_dereference.8] line 35 dereference failure: pointer invalid in g->A: SUCCESS
+[asked.pointer_dereference.9] line 35 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[asked.pointer_dereference.10] line 35 dereference failure: dead object in g->A: SUCCESS
+[asked.pointer_dereference.11] line 35 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[asked.pointer_dereference.12] line 35 dereference failure: invalid integer address in g->A: SUCCESS
+[asked.pointer_dereference.13] line 35 dereference failure: pointer NULL in g->adv: SUCCESS
+[asked.pointer_dereference.14] line 35 dereference failure: pointer invalid in g->adv: SUCCESS
+[asked.pointer_dereference.15] line 35 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[asked.pointer_dereference.16] line 35 dereference failure: dead object in g->adv: SUCCESS
+[asked.pointer_dereference.17] line 35 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[asked.pointer_dereference.18] line 35 dereference failure: invalid integer address in g->adv: SUCCESS
+[asked.pointer_dereference.19] line 35 dereference failure: pointer NULL in g->last: SUCCESS
+[asked.pointer_dereference.20] line 35 dereference failure: pointer invalid in g->last: SUCCESS
+[asked.pointer_dereference.21] line 35 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[asked.pointer_dereference.22] line 35 dereference failure: dead object in g->last: SUCCESS
+[asked.pointer_dereference.23] line 35 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[asked.pointer_dereference.24] line 35 dereference failure: invalid integer address in g->last: SUCCESS
+[asked.division-by-zero.1] line 36 division by zero in (((uint64_t)((int64_t)g->adv.expo - g->A) + (unsigned long int)g->W) - (unsigned long int)1u) / (unsigned long int)g->W: SUCCESS
+[asked.overflow.1] line 36 arithmetic overflow on signed - in (int64_t)g->adv.expo - g->A: SUCCESS
+[asked.pointer_dereference.25] line 36 dereference failure: pointer NULL in g->last: SUCCESS
+[asked.pointer_dereference.26] line 36 dereference failure: pointer invalid in g->last: SUCCESS
+[asked.pointer_dereference.27] line 36 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[asked.pointer_dereference.28] line 36 dereference failure: dead object in g->last: SUCCESS
+[asked.pointer_dereference.29] line 36 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[asked.pointer_dereference.30] line 36 dereference failure: invalid integer address in g->last: SUCCESS
+[asked.pointer_dereference.31] line 36 dereference failure: pointer NULL in g->adv: SUCCESS
+[asked.pointer_dereference.32] line 36 dereference failure: pointer invalid in g->adv: SUCCESS
+[asked.pointer_dereference.33] line 36 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[asked.pointer_dereference.34] line 36 dereference failure: dead object in g->adv: SUCCESS
+[asked.pointer_dereference.35] line 36 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[asked.pointer_dereference.36] line 36 dereference failure: invalid integer address in g->adv: SUCCESS
+[asked.pointer_dereference.37] line 36 dereference failure: pointer NULL in g->A: SUCCESS
+[asked.pointer_dereference.38] line 36 dereference failure: pointer invalid in g->A: SUCCESS
+[asked.pointer_dereference.39] line 36 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[asked.pointer_dereference.40] line 36 dereference failure: dead object in g->A: SUCCESS
+[asked.pointer_dereference.41] line 36 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[asked.pointer_dereference.42] line 36 dereference failure: invalid integer address in g->A: SUCCESS
+[asked.pointer_dereference.43] line 36 dereference failure: pointer NULL in g->W: SUCCESS
+[asked.pointer_dereference.44] line 36 dereference failure: pointer invalid in g->W: SUCCESS
+[asked.pointer_dereference.45] line 36 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[asked.pointer_dereference.46] line 36 dereference failure: dead object in g->W: SUCCESS
+[asked.pointer_dereference.47] line 36 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[asked.pointer_dereference.48] line 36 dereference failure: invalid integer address in g->W: SUCCESS
+[asked.pointer_dereference.49] line 37 dereference failure: pointer NULL in g->first: SUCCESS
+[asked.pointer_dereference.50] line 37 dereference failure: pointer invalid in g->first: SUCCESS
+[asked.pointer_dereference.51] line 37 dereference failure: deallocated dynamic object in g->first: SUCCESS
+[asked.pointer_dereference.52] line 37 dereference failure: dead object in g->first: SUCCESS
+[asked.pointer_dereference.53] line 37 dereference failure: pointer outside object bounds in g->first: SUCCESS
+[asked.pointer_dereference.54] line 37 dereference failure: invalid integer address in g->first: SUCCESS
+[asked.pointer_dereference.55] line 37 dereference failure: pointer NULL in g->last: SUCCESS
+[asked.pointer_dereference.56] line 37 dereference failure: pointer invalid in g->last: SUCCESS
+[asked.pointer_dereference.57] line 37 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[asked.pointer_dereference.58] line 37 dereference failure: dead object in g->last: SUCCESS
+[asked.pointer_dereference.59] line 37 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[asked.pointer_dereference.60] line 37 dereference failure: invalid integer address in g->last: SUCCESS
+
+fw/guard.c function drift
+[drift.pointer_dereference.1] line 13 dereference failure: pointer NULL in g->last: SUCCESS
+[drift.pointer_dereference.2] line 13 dereference failure: pointer invalid in g->last: SUCCESS
+[drift.pointer_dereference.3] line 13 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[drift.pointer_dereference.4] line 13 dereference failure: dead object in g->last: SUCCESS
+[drift.pointer_dereference.5] line 13 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[drift.pointer_dereference.6] line 13 dereference failure: invalid integer address in g->last: SUCCESS
+[drift.pointer_dereference.7] line 13 dereference failure: pointer NULL in g->Ws: SUCCESS
+[drift.pointer_dereference.8] line 13 dereference failure: pointer invalid in g->Ws: SUCCESS
+[drift.pointer_dereference.9] line 13 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[drift.pointer_dereference.10] line 13 dereference failure: dead object in g->Ws: SUCCESS
+[drift.pointer_dereference.11] line 13 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[drift.pointer_dereference.12] line 13 dereference failure: invalid integer address in g->Ws: SUCCESS
+[drift.pointer_dereference.13] line 13 dereference failure: pointer NULL in g->W: SUCCESS
+[drift.pointer_dereference.14] line 13 dereference failure: pointer invalid in g->W: SUCCESS
+[drift.pointer_dereference.15] line 13 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[drift.pointer_dereference.16] line 13 dereference failure: dead object in g->W: SUCCESS
+[drift.pointer_dereference.17] line 13 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[drift.pointer_dereference.18] line 13 dereference failure: invalid integer address in g->W: SUCCESS
+[drift.overflow.1] line 14 arithmetic overflow on signed + in g->As + e: SUCCESS
+[drift.overflow.2] line 14 arithmetic overflow on signed + in g->A + o: SUCCESS
+[drift.overflow.3] line 14 arithmetic overflow on signed + in g->s + e: SUCCESS
+[drift.overflow.4] line 14 arithmetic overflow on signed - in (g->s + e) - o: SUCCESS
+[drift.pointer_dereference.19] line 14 dereference failure: pointer NULL in g->As: SUCCESS
+[drift.pointer_dereference.20] line 14 dereference failure: pointer invalid in g->As: SUCCESS
+[drift.pointer_dereference.21] line 14 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[drift.pointer_dereference.22] line 14 dereference failure: dead object in g->As: SUCCESS
+[drift.pointer_dereference.23] line 14 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[drift.pointer_dereference.24] line 14 dereference failure: invalid integer address in g->As: SUCCESS
+[drift.pointer_dereference.25] line 14 dereference failure: pointer NULL in g->A: SUCCESS
+[drift.pointer_dereference.26] line 14 dereference failure: pointer invalid in g->A: SUCCESS
+[drift.pointer_dereference.27] line 14 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[drift.pointer_dereference.28] line 14 dereference failure: dead object in g->A: SUCCESS
+[drift.pointer_dereference.29] line 14 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[drift.pointer_dereference.30] line 14 dereference failure: invalid integer address in g->A: SUCCESS
+[drift.pointer_dereference.31] line 14 dereference failure: pointer NULL in g->s: SUCCESS
+[drift.pointer_dereference.32] line 14 dereference failure: pointer invalid in g->s: SUCCESS
+[drift.pointer_dereference.33] line 14 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[drift.pointer_dereference.34] line 14 dereference failure: dead object in g->s: SUCCESS
+[drift.pointer_dereference.35] line 14 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[drift.pointer_dereference.36] line 14 dereference failure: invalid integer address in g->s: SUCCESS
+[drift.pointer_dereference.37] line 14 dereference failure: pointer NULL in g->s: SUCCESS
+[drift.pointer_dereference.38] line 14 dereference failure: pointer invalid in g->s: SUCCESS
+[drift.pointer_dereference.39] line 14 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[drift.pointer_dereference.40] line 14 dereference failure: dead object in g->s: SUCCESS
+[drift.pointer_dereference.41] line 14 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[drift.pointer_dereference.42] line 14 dereference failure: invalid integer address in g->s: SUCCESS
+[drift.pointer_dereference.43] line 14 dereference failure: pointer NULL in g->last: SUCCESS
+[drift.pointer_dereference.44] line 14 dereference failure: pointer invalid in g->last: SUCCESS
+[drift.pointer_dereference.45] line 14 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[drift.pointer_dereference.46] line 14 dereference failure: dead object in g->last: SUCCESS
+[drift.pointer_dereference.47] line 14 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[drift.pointer_dereference.48] line 14 dereference failure: invalid integer address in g->last: SUCCESS
+[drift.pointer_dereference.49] line 14 dereference failure: pointer NULL in g->dB: SUCCESS
+[drift.pointer_dereference.50] line 14 dereference failure: pointer invalid in g->dB: SUCCESS
+[drift.pointer_dereference.51] line 14 dereference failure: deallocated dynamic object in g->dB: SUCCESS
+[drift.pointer_dereference.52] line 14 dereference failure: dead object in g->dB: SUCCESS
+[drift.pointer_dereference.53] line 14 dereference failure: pointer outside object bounds in g->dB: SUCCESS
+[drift.pointer_dereference.54] line 14 dereference failure: invalid integer address in g->dB: SUCCESS
+
+fw/guard.c function guard_arrive
+[guard_arrive.pointer_dereference.1] line 74 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_arrive.pointer_dereference.2] line 74 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_arrive.pointer_dereference.3] line 74 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.4] line 74 dereference failure: dead object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.5] line 74 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_arrive.pointer_dereference.6] line 74 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_arrive.pointer_dereference.7] line 74 dereference failure: pointer NULL in g->first: SUCCESS
+[guard_arrive.pointer_dereference.8] line 74 dereference failure: pointer invalid in g->first: SUCCESS
+[guard_arrive.pointer_dereference.9] line 74 dereference failure: deallocated dynamic object in g->first: SUCCESS
+[guard_arrive.pointer_dereference.10] line 74 dereference failure: dead object in g->first: SUCCESS
+[guard_arrive.pointer_dereference.11] line 74 dereference failure: pointer outside object bounds in g->first: SUCCESS
+[guard_arrive.pointer_dereference.12] line 74 dereference failure: invalid integer address in g->first: SUCCESS
+[guard_arrive.pointer_dereference.13] line 74 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_arrive.pointer_dereference.14] line 74 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_arrive.pointer_dereference.15] line 74 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.16] line 74 dereference failure: dead object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.17] line 74 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_arrive.pointer_dereference.18] line 74 dereference failure: invalid integer address in g->want: SUCCESS
+[guard_arrive.pointer_dereference.19] line 74 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.20] line 74 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.21] line 74 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.22] line 74 dereference failure: dead object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.23] line 74 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.24] line 74 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.25] line 74 dereference failure: pointer NULL in *adv: SUCCESS
+[guard_arrive.pointer_dereference.26] line 74 dereference failure: pointer invalid in *adv: SUCCESS
+[guard_arrive.pointer_dereference.27] line 74 dereference failure: deallocated dynamic object in *adv: SUCCESS
+[guard_arrive.pointer_dereference.28] line 74 dereference failure: dead object in *adv: SUCCESS
+[guard_arrive.pointer_dereference.29] line 74 dereference failure: pointer outside object bounds in *adv: SUCCESS
+[guard_arrive.pointer_dereference.30] line 74 dereference failure: invalid integer address in *adv: SUCCESS
+[guard_arrive.pointer_dereference.31] line 75 dereference failure: pointer NULL in g->A: SUCCESS
+[guard_arrive.pointer_dereference.32] line 75 dereference failure: pointer invalid in g->A: SUCCESS
+[guard_arrive.pointer_dereference.33] line 75 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[guard_arrive.pointer_dereference.34] line 75 dereference failure: dead object in g->A: SUCCESS
+[guard_arrive.pointer_dereference.35] line 75 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[guard_arrive.pointer_dereference.36] line 75 dereference failure: invalid integer address in g->A: SUCCESS
+[guard_arrive.pointer_dereference.37] line 75 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.38] line 75 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.39] line 75 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.40] line 75 dereference failure: dead object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.41] line 75 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.42] line 75 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.43] line 75 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.44] line 75 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.45] line 75 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.46] line 75 dereference failure: dead object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.47] line 75 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.48] line 75 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.49] line 75 dereference failure: pointer NULL in g->first: SUCCESS
+[guard_arrive.pointer_dereference.50] line 75 dereference failure: pointer invalid in g->first: SUCCESS
+[guard_arrive.pointer_dereference.51] line 75 dereference failure: deallocated dynamic object in g->first: SUCCESS
+[guard_arrive.pointer_dereference.52] line 75 dereference failure: dead object in g->first: SUCCESS
+[guard_arrive.pointer_dereference.53] line 75 dereference failure: pointer outside object bounds in g->first: SUCCESS
+[guard_arrive.pointer_dereference.54] line 75 dereference failure: invalid integer address in g->first: SUCCESS
+[guard_arrive.pointer_dereference.55] line 75 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.56] line 75 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.57] line 75 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.58] line 75 dereference failure: dead object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.59] line 75 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.60] line 75 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.61] line 75 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_arrive.pointer_dereference.62] line 75 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_arrive.pointer_dereference.63] line 75 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.64] line 75 dereference failure: dead object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.65] line 75 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_arrive.pointer_dereference.66] line 75 dereference failure: invalid integer address in g->want: SUCCESS
+[guard_arrive.pointer_dereference.67] line 76 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_arrive.pointer_dereference.68] line 76 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_arrive.pointer_dereference.69] line 76 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.70] line 76 dereference failure: dead object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.71] line 76 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_arrive.pointer_dereference.72] line 76 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_arrive.pointer_dereference.73] line 76 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.74] line 76 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.75] line 76 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.76] line 76 dereference failure: dead object in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.77] line 76 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.78] line 76 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.79] line 76 dereference failure: pointer NULL in g->n: SUCCESS
+[guard_arrive.pointer_dereference.80] line 76 dereference failure: pointer invalid in g->n: SUCCESS
+[guard_arrive.pointer_dereference.81] line 76 dereference failure: deallocated dynamic object in g->n: SUCCESS
+[guard_arrive.pointer_dereference.82] line 76 dereference failure: dead object in g->n: SUCCESS
+[guard_arrive.pointer_dereference.83] line 76 dereference failure: pointer outside object bounds in g->n: SUCCESS
+[guard_arrive.pointer_dereference.84] line 76 dereference failure: invalid integer address in g->n: SUCCESS
+[guard_arrive.pointer_dereference.85] line 77 dereference failure: pointer NULL in g->n: SUCCESS
+[guard_arrive.pointer_dereference.86] line 77 dereference failure: pointer invalid in g->n: SUCCESS
+[guard_arrive.pointer_dereference.87] line 77 dereference failure: deallocated dynamic object in g->n: SUCCESS
+[guard_arrive.pointer_dereference.88] line 77 dereference failure: dead object in g->n: SUCCESS
+[guard_arrive.pointer_dereference.89] line 77 dereference failure: pointer outside object bounds in g->n: SUCCESS
+[guard_arrive.pointer_dereference.90] line 77 dereference failure: invalid integer address in g->n: SUCCESS
+[guard_arrive.pointer_dereference.91] line 77 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.92] line 77 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.93] line 77 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.94] line 77 dereference failure: dead object in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.95] line 77 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.96] line 77 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_arrive.pointer_dereference.97] line 77 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_arrive.pointer_dereference.98] line 77 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_arrive.pointer_dereference.99] line 77 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.100] line 77 dereference failure: dead object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.101] line 77 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_arrive.pointer_dereference.102] line 77 dereference failure: invalid integer address in g->want: SUCCESS
+[guard_arrive.overflow.1] line 78 arithmetic overflow on signed - in (int64_t)g->beta - g->As: SUCCESS
+[guard_arrive.overflow.2] line 78 arithmetic overflow on signed + in g->s + ((int64_t)g->beta - g->As): SUCCESS
+[guard_arrive.pointer_dereference.103] line 78 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.104] line 78 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.105] line 78 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.106] line 78 dereference failure: dead object in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.107] line 78 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.108] line 78 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_arrive.pointer_dereference.109] line 78 dereference failure: pointer NULL in g->As: SUCCESS
+[guard_arrive.pointer_dereference.110] line 78 dereference failure: pointer invalid in g->As: SUCCESS
+[guard_arrive.pointer_dereference.111] line 78 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.112] line 78 dereference failure: dead object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.113] line 78 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[guard_arrive.pointer_dereference.114] line 78 dereference failure: invalid integer address in g->As: SUCCESS
+[guard_arrive.pointer_dereference.115] line 78 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.116] line 78 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.117] line 78 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.118] line 78 dereference failure: dead object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.119] line 78 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.120] line 78 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.121] line 78 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_arrive.pointer_dereference.122] line 78 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_arrive.pointer_dereference.123] line 78 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.124] line 78 dereference failure: dead object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.125] line 78 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_arrive.pointer_dereference.126] line 78 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_arrive.pointer_dereference.127] line 78 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.128] line 78 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.129] line 78 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.130] line 78 dereference failure: dead object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.131] line 78 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.132] line 78 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.133] line 78 dereference failure: pointer NULL in g->As: SUCCESS
+[guard_arrive.pointer_dereference.134] line 78 dereference failure: pointer invalid in g->As: SUCCESS
+[guard_arrive.pointer_dereference.135] line 78 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.136] line 78 dereference failure: dead object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.137] line 78 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[guard_arrive.pointer_dereference.138] line 78 dereference failure: invalid integer address in g->As: SUCCESS
+[guard_arrive.pointer_dereference.139] line 78 dereference failure: pointer NULL in g->As: SUCCESS
+[guard_arrive.pointer_dereference.140] line 78 dereference failure: pointer invalid in g->As: SUCCESS
+[guard_arrive.pointer_dereference.141] line 78 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.142] line 78 dereference failure: dead object in g->As: SUCCESS
+[guard_arrive.pointer_dereference.143] line 78 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[guard_arrive.pointer_dereference.144] line 78 dereference failure: invalid integer address in g->As: SUCCESS
+[guard_arrive.pointer_dereference.145] line 78 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.146] line 78 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.147] line 78 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.148] line 78 dereference failure: dead object in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.149] line 78 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.150] line 78 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_arrive.pointer_dereference.151] line 78 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_arrive.pointer_dereference.152] line 78 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_arrive.pointer_dereference.153] line 78 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.154] line 78 dereference failure: dead object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.155] line 78 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_arrive.pointer_dereference.156] line 78 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_arrive.pointer_dereference.157] line 78 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_arrive.pointer_dereference.158] line 78 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_arrive.pointer_dereference.159] line 78 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.160] line 78 dereference failure: dead object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.161] line 78 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_arrive.pointer_dereference.162] line 78 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_arrive.pointer_dereference.163] line 79 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_arrive.pointer_dereference.164] line 79 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_arrive.pointer_dereference.165] line 79 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.166] line 79 dereference failure: dead object in g->W: SUCCESS
+[guard_arrive.pointer_dereference.167] line 79 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_arrive.pointer_dereference.168] line 79 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_arrive.pointer_dereference.169] line 80 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_arrive.pointer_dereference.170] line 80 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_arrive.pointer_dereference.171] line 80 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.172] line 80 dereference failure: dead object in g->want: SUCCESS
+[guard_arrive.pointer_dereference.173] line 80 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_arrive.pointer_dereference.174] line 80 dereference failure: invalid integer address in g->want: SUCCESS
+[guard_arrive.pointer_dereference.175] line 80 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_arrive.pointer_dereference.176] line 80 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_arrive.pointer_dereference.177] line 80 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.178] line 80 dereference failure: dead object in g->s: SUCCESS
+[guard_arrive.pointer_dereference.179] line 80 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_arrive.pointer_dereference.180] line 80 dereference failure: invalid integer address in g->s: SUCCESS
+
+fw/guard.c function guard_commit
+[guard_commit.pointer_dereference.1] line 60 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_commit.pointer_dereference.2] line 60 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_commit.pointer_dereference.3] line 60 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_commit.pointer_dereference.4] line 60 dereference failure: dead object in g->last: SUCCESS
+[guard_commit.pointer_dereference.5] line 60 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_commit.pointer_dereference.6] line 60 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_commit.overflow.1] line 64 arithmetic overflow on signed - in g->s - (int64_t)g->beta: SUCCESS
+[guard_commit.pointer_dereference.7] line 64 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_commit.pointer_dereference.8] line 64 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_commit.pointer_dereference.9] line 64 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_commit.pointer_dereference.10] line 64 dereference failure: dead object in g->s: SUCCESS
+[guard_commit.pointer_dereference.11] line 64 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_commit.pointer_dereference.12] line 64 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_commit.pointer_dereference.13] line 64 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_commit.pointer_dereference.14] line 64 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_commit.pointer_dereference.15] line 64 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_commit.pointer_dereference.16] line 64 dereference failure: dead object in g->beta: SUCCESS
+[guard_commit.pointer_dereference.17] line 64 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_commit.pointer_dereference.18] line 64 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_commit.pointer_dereference.19] line 64 dereference failure: pointer NULL in g->K: SUCCESS
+[guard_commit.pointer_dereference.20] line 64 dereference failure: pointer invalid in g->K: SUCCESS
+[guard_commit.pointer_dereference.21] line 64 dereference failure: deallocated dynamic object in g->K: SUCCESS
+[guard_commit.pointer_dereference.22] line 64 dereference failure: dead object in g->K: SUCCESS
+[guard_commit.pointer_dereference.23] line 64 dereference failure: pointer outside object bounds in g->K: SUCCESS
+[guard_commit.pointer_dereference.24] line 64 dereference failure: invalid integer address in g->K: SUCCESS
+[guard_commit.pointer_dereference.25] line 64 dereference failure: pointer NULL in g->A: SUCCESS
+[guard_commit.pointer_dereference.26] line 64 dereference failure: pointer invalid in g->A: SUCCESS
+[guard_commit.pointer_dereference.27] line 64 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[guard_commit.pointer_dereference.28] line 64 dereference failure: dead object in g->A: SUCCESS
+[guard_commit.pointer_dereference.29] line 64 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[guard_commit.pointer_dereference.30] line 64 dereference failure: invalid integer address in g->A: SUCCESS
+[guard_commit.pointer_dereference.31] line 64 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_commit.pointer_dereference.32] line 64 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_commit.pointer_dereference.33] line 64 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_commit.pointer_dereference.34] line 64 dereference failure: dead object in g->W: SUCCESS
+[guard_commit.pointer_dereference.35] line 64 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_commit.pointer_dereference.36] line 64 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_commit.pointer_dereference.37] line 64 dereference failure: pointer NULL in g->n: SUCCESS
+[guard_commit.pointer_dereference.38] line 64 dereference failure: pointer invalid in g->n: SUCCESS
+[guard_commit.pointer_dereference.39] line 64 dereference failure: deallocated dynamic object in g->n: SUCCESS
+[guard_commit.pointer_dereference.40] line 64 dereference failure: dead object in g->n: SUCCESS
+[guard_commit.pointer_dereference.41] line 64 dereference failure: pointer outside object bounds in g->n: SUCCESS
+[guard_commit.pointer_dereference.42] line 64 dereference failure: invalid integer address in g->n: SUCCESS
+[guard_commit.pointer_dereference.43] line 64 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_commit.pointer_dereference.44] line 64 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_commit.pointer_dereference.45] line 64 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_commit.pointer_dereference.46] line 64 dereference failure: dead object in g->want: SUCCESS
+[guard_commit.pointer_dereference.47] line 64 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_commit.pointer_dereference.48] line 64 dereference failure: invalid integer address in g->want: SUCCESS
+
+fw/guard.c function guard_deadline
+[guard_deadline.pointer_dereference.1] line 44 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_deadline.pointer_dereference.2] line 44 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_deadline.pointer_dereference.3] line 44 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.4] line 44 dereference failure: dead object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.5] line 44 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_deadline.pointer_dereference.6] line 44 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_deadline.pointer_dereference.7] line 45 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_deadline.pointer_dereference.8] line 45 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_deadline.pointer_dereference.9] line 45 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_deadline.pointer_dereference.10] line 45 dereference failure: dead object in g->last: SUCCESS
+[guard_deadline.pointer_dereference.11] line 45 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_deadline.pointer_dereference.12] line 45 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_deadline.pointer_dereference.13] line 45 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_deadline.pointer_dereference.14] line 45 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_deadline.pointer_dereference.15] line 45 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_deadline.pointer_dereference.16] line 45 dereference failure: dead object in g->s: SUCCESS
+[guard_deadline.pointer_dereference.17] line 45 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_deadline.pointer_dereference.18] line 45 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_deadline.pointer_dereference.19] line 46 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.20] line 46 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.21] line 46 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.22] line 46 dereference failure: dead object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.23] line 46 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.24] line 46 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_deadline.division-by-zero.1] line 49 division by zero in (uint64_t)s / (unsigned long int)(g->W - g->Ws): SUCCESS
+[guard_deadline.pointer_dereference.25] line 49 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_deadline.pointer_dereference.26] line 49 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_deadline.pointer_dereference.27] line 49 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.28] line 49 dereference failure: dead object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.29] line 49 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_deadline.pointer_dereference.30] line 49 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_deadline.pointer_dereference.31] line 49 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.32] line 49 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.33] line 49 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.34] line 49 dereference failure: dead object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.35] line 49 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.36] line 49 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.37] line 49 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_deadline.pointer_dereference.38] line 49 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_deadline.pointer_dereference.39] line 49 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.40] line 49 dereference failure: dead object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.41] line 49 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_deadline.pointer_dereference.42] line 49 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_deadline.pointer_dereference.43] line 49 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.44] line 49 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.45] line 49 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.46] line 49 dereference failure: dead object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.47] line 49 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.48] line 49 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_deadline.overflow.1] line 53 arithmetic overflow on signed + in s + (int64_t)((uint64_t)g->Ws * (ts - cur)): SUCCESS
+[guard_deadline.overflow.2] line 53 arithmetic overflow on signed - in (s + (int64_t)((uint64_t)g->Ws * (ts - cur))) - (int64_t)((uint64_t)g->W * (ts - cur)): SUCCESS
+[guard_deadline.overflow.3] line 53 arithmetic overflow on signed + in s + (int64_t)g->beta: SUCCESS
+[guard_deadline.pointer_dereference.49] line 53 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.50] line 53 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.51] line 53 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.52] line 53 dereference failure: dead object in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.53] line 53 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.54] line 53 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_deadline.pointer_dereference.55] line 53 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_deadline.pointer_dereference.56] line 53 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_deadline.pointer_dereference.57] line 53 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.58] line 53 dereference failure: dead object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.59] line 53 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_deadline.pointer_dereference.60] line 53 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_deadline.pointer_dereference.61] line 53 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_deadline.pointer_dereference.62] line 53 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_deadline.pointer_dereference.63] line 53 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_deadline.pointer_dereference.64] line 53 dereference failure: dead object in g->beta: SUCCESS
+[guard_deadline.pointer_dereference.65] line 53 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_deadline.pointer_dereference.66] line 53 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_deadline.division-by-zero.2] line 55 division by zero in (uint64_t)s / (unsigned long int)g->W: SUCCESS
+[guard_deadline.pointer_dereference.67] line 55 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_deadline.pointer_dereference.68] line 55 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_deadline.pointer_dereference.69] line 55 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.70] line 55 dereference failure: dead object in g->W: SUCCESS
+[guard_deadline.pointer_dereference.71] line 55 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_deadline.pointer_dereference.72] line 55 dereference failure: invalid integer address in g->W: SUCCESS
+
+fw/guard.c function guard_init
+[guard_init.pointer_dereference.1] line 28 dereference failure: pointer NULL in g->beta: SUCCESS
+[guard_init.pointer_dereference.2] line 28 dereference failure: pointer invalid in g->beta: SUCCESS
+[guard_init.pointer_dereference.3] line 28 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[guard_init.pointer_dereference.4] line 28 dereference failure: dead object in g->beta: SUCCESS
+[guard_init.pointer_dereference.5] line 28 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[guard_init.pointer_dereference.6] line 28 dereference failure: invalid integer address in g->beta: SUCCESS
+[guard_init.pointer_dereference.7] line 28 dereference failure: pointer NULL in g->s: SUCCESS
+[guard_init.pointer_dereference.8] line 28 dereference failure: pointer invalid in g->s: SUCCESS
+[guard_init.pointer_dereference.9] line 28 dereference failure: deallocated dynamic object in g->s: SUCCESS
+[guard_init.pointer_dereference.10] line 28 dereference failure: dead object in g->s: SUCCESS
+[guard_init.pointer_dereference.11] line 28 dereference failure: pointer outside object bounds in g->s: SUCCESS
+[guard_init.pointer_dereference.12] line 28 dereference failure: invalid integer address in g->s: SUCCESS
+[guard_init.pointer_dereference.13] line 28 dereference failure: pointer NULL in g->As: SUCCESS
+[guard_init.pointer_dereference.14] line 28 dereference failure: pointer invalid in g->As: SUCCESS
+[guard_init.pointer_dereference.15] line 28 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[guard_init.pointer_dereference.16] line 28 dereference failure: dead object in g->As: SUCCESS
+[guard_init.pointer_dereference.17] line 28 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[guard_init.pointer_dereference.18] line 28 dereference failure: invalid integer address in g->As: SUCCESS
+[guard_init.pointer_dereference.19] line 28 dereference failure: pointer NULL in g->A: SUCCESS
+[guard_init.pointer_dereference.20] line 28 dereference failure: pointer invalid in g->A: SUCCESS
+[guard_init.pointer_dereference.21] line 28 dereference failure: deallocated dynamic object in g->A: SUCCESS
+[guard_init.pointer_dereference.22] line 28 dereference failure: dead object in g->A: SUCCESS
+[guard_init.pointer_dereference.23] line 28 dereference failure: pointer outside object bounds in g->A: SUCCESS
+[guard_init.pointer_dereference.24] line 28 dereference failure: invalid integer address in g->A: SUCCESS
+[guard_init.pointer_dereference.25] line 28 dereference failure: pointer NULL in g->n: SUCCESS
+[guard_init.pointer_dereference.26] line 28 dereference failure: pointer invalid in g->n: SUCCESS
+[guard_init.pointer_dereference.27] line 28 dereference failure: deallocated dynamic object in g->n: SUCCESS
+[guard_init.pointer_dereference.28] line 28 dereference failure: dead object in g->n: SUCCESS
+[guard_init.pointer_dereference.29] line 28 dereference failure: pointer outside object bounds in g->n: SUCCESS
+[guard_init.pointer_dereference.30] line 28 dereference failure: invalid integer address in g->n: SUCCESS
+[guard_init.pointer_dereference.31] line 28 dereference failure: pointer NULL in g->Ws: SUCCESS
+[guard_init.pointer_dereference.32] line 28 dereference failure: pointer invalid in g->Ws: SUCCESS
+[guard_init.pointer_dereference.33] line 28 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[guard_init.pointer_dereference.34] line 28 dereference failure: dead object in g->Ws: SUCCESS
+[guard_init.pointer_dereference.35] line 28 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[guard_init.pointer_dereference.36] line 28 dereference failure: invalid integer address in g->Ws: SUCCESS
+[guard_init.pointer_dereference.37] line 28 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_init.pointer_dereference.38] line 28 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_init.pointer_dereference.39] line 28 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_init.pointer_dereference.40] line 28 dereference failure: dead object in g->W: SUCCESS
+[guard_init.pointer_dereference.41] line 28 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_init.pointer_dereference.42] line 28 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_init.pointer_dereference.43] line 28 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_init.pointer_dereference.44] line 28 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_init.pointer_dereference.45] line 28 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_init.pointer_dereference.46] line 28 dereference failure: dead object in g->last: SUCCESS
+[guard_init.pointer_dereference.47] line 28 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_init.pointer_dereference.48] line 28 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_init.pointer_dereference.49] line 28 dereference failure: pointer NULL in g->first: SUCCESS
+[guard_init.pointer_dereference.50] line 28 dereference failure: pointer invalid in g->first: SUCCESS
+[guard_init.pointer_dereference.51] line 28 dereference failure: deallocated dynamic object in g->first: SUCCESS
+[guard_init.pointer_dereference.52] line 28 dereference failure: dead object in g->first: SUCCESS
+[guard_init.pointer_dereference.53] line 28 dereference failure: pointer outside object bounds in g->first: SUCCESS
+[guard_init.pointer_dereference.54] line 28 dereference failure: invalid integer address in g->first: SUCCESS
+[guard_init.pointer_dereference.55] line 29 dereference failure: pointer NULL in g->want: SUCCESS
+[guard_init.pointer_dereference.56] line 29 dereference failure: pointer invalid in g->want: SUCCESS
+[guard_init.pointer_dereference.57] line 29 dereference failure: deallocated dynamic object in g->want: SUCCESS
+[guard_init.pointer_dereference.58] line 29 dereference failure: dead object in g->want: SUCCESS
+[guard_init.pointer_dereference.59] line 29 dereference failure: pointer outside object bounds in g->want: SUCCESS
+[guard_init.pointer_dereference.60] line 29 dereference failure: invalid integer address in g->want: SUCCESS
+[guard_init.pointer_dereference.61] line 29 dereference failure: pointer NULL in g->dB: SUCCESS
+[guard_init.pointer_dereference.62] line 29 dereference failure: pointer invalid in g->dB: SUCCESS
+[guard_init.pointer_dereference.63] line 29 dereference failure: deallocated dynamic object in g->dB: SUCCESS
+[guard_init.pointer_dereference.64] line 29 dereference failure: dead object in g->dB: SUCCESS
+[guard_init.pointer_dereference.65] line 29 dereference failure: pointer outside object bounds in g->dB: SUCCESS
+[guard_init.pointer_dereference.66] line 29 dereference failure: invalid integer address in g->dB: SUCCESS
+[guard_init.pointer_dereference.67] line 29 dereference failure: pointer NULL in g->forced: SUCCESS
+[guard_init.pointer_dereference.68] line 29 dereference failure: pointer invalid in g->forced: SUCCESS
+[guard_init.pointer_dereference.69] line 29 dereference failure: deallocated dynamic object in g->forced: SUCCESS
+[guard_init.pointer_dereference.70] line 29 dereference failure: dead object in g->forced: SUCCESS
+[guard_init.pointer_dereference.71] line 29 dereference failure: pointer outside object bounds in g->forced: SUCCESS
+[guard_init.pointer_dereference.72] line 29 dereference failure: invalid integer address in g->forced: SUCCESS
+[guard_init.pointer_dereference.73] line 29 dereference failure: pointer NULL in g->K: SUCCESS
+[guard_init.pointer_dereference.74] line 29 dereference failure: pointer invalid in g->K: SUCCESS
+[guard_init.pointer_dereference.75] line 29 dereference failure: deallocated dynamic object in g->K: SUCCESS
+[guard_init.pointer_dereference.76] line 29 dereference failure: dead object in g->K: SUCCESS
+[guard_init.pointer_dereference.77] line 29 dereference failure: pointer outside object bounds in g->K: SUCCESS
+[guard_init.pointer_dereference.78] line 29 dereference failure: invalid integer address in g->K: SUCCESS
+[guard_init.pointer_dereference.79] line 29 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_init.pointer_dereference.80] line 29 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_init.pointer_dereference.81] line 29 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_init.pointer_dereference.82] line 29 dereference failure: dead object in g->adv: SUCCESS
+[guard_init.pointer_dereference.83] line 29 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_init.pointer_dereference.84] line 29 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_init.pointer_dereference.85] line 29 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_init.pointer_dereference.86] line 29 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_init.pointer_dereference.87] line 29 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_init.pointer_dereference.88] line 29 dereference failure: dead object in g->adv: SUCCESS
+[guard_init.pointer_dereference.89] line 29 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_init.pointer_dereference.90] line 29 dereference failure: invalid integer address in g->adv: SUCCESS
+[guard_init.pointer_dereference.91] line 29 dereference failure: pointer NULL in g->adv: SUCCESS
+[guard_init.pointer_dereference.92] line 29 dereference failure: pointer invalid in g->adv: SUCCESS
+[guard_init.pointer_dereference.93] line 29 dereference failure: deallocated dynamic object in g->adv: SUCCESS
+[guard_init.pointer_dereference.94] line 29 dereference failure: dead object in g->adv: SUCCESS
+[guard_init.pointer_dereference.95] line 29 dereference failure: pointer outside object bounds in g->adv: SUCCESS
+[guard_init.pointer_dereference.96] line 29 dereference failure: invalid integer address in g->adv: SUCCESS
+
+fw/guard.c function guard_stamp
+[guard_stamp.pointer_dereference.1] line 68 dereference failure: pointer NULL in g->W: SUCCESS
+[guard_stamp.pointer_dereference.2] line 68 dereference failure: pointer invalid in g->W: SUCCESS
+[guard_stamp.pointer_dereference.3] line 68 dereference failure: deallocated dynamic object in g->W: SUCCESS
+[guard_stamp.pointer_dereference.4] line 68 dereference failure: dead object in g->W: SUCCESS
+[guard_stamp.pointer_dereference.5] line 68 dereference failure: pointer outside object bounds in g->W: SUCCESS
+[guard_stamp.pointer_dereference.6] line 68 dereference failure: invalid integer address in g->W: SUCCESS
+[guard_stamp.pointer_dereference.7] line 68 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_stamp.pointer_dereference.8] line 68 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_stamp.pointer_dereference.9] line 68 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.10] line 68 dereference failure: dead object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.11] line 68 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_stamp.pointer_dereference.12] line 68 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_stamp.pointer_dereference.13] line 68 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_stamp.pointer_dereference.14] line 68 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_stamp.pointer_dereference.15] line 68 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.16] line 68 dereference failure: dead object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.17] line 68 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_stamp.pointer_dereference.18] line 68 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_stamp.pointer_dereference.19] line 68 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_stamp.pointer_dereference.20] line 68 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_stamp.pointer_dereference.21] line 68 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.22] line 68 dereference failure: dead object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.23] line 68 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_stamp.pointer_dereference.24] line 68 dereference failure: invalid integer address in g->last: SUCCESS
+[guard_stamp.pointer_dereference.25] line 68 dereference failure: pointer NULL in g->last: SUCCESS
+[guard_stamp.pointer_dereference.26] line 68 dereference failure: pointer invalid in g->last: SUCCESS
+[guard_stamp.pointer_dereference.27] line 68 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.28] line 68 dereference failure: dead object in g->last: SUCCESS
+[guard_stamp.pointer_dereference.29] line 68 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[guard_stamp.pointer_dereference.30] line 68 dereference failure: invalid integer address in g->last: SUCCESS
+
+fw/guard.c function shadow_due
+[shadow_due.division-by-zero.1] line 8 division by zero in (((uint64_t)((int64_t)g->beta - g->As) + (unsigned long int)g->Ws) - (unsigned long int)1u) / (unsigned long int)g->Ws: SUCCESS
+[shadow_due.overflow.1] line 8 arithmetic overflow on signed - in (int64_t)g->beta - g->As: SUCCESS
+[shadow_due.pointer_dereference.1] line 8 dereference failure: pointer NULL in g->As: SUCCESS
+[shadow_due.pointer_dereference.2] line 8 dereference failure: pointer invalid in g->As: SUCCESS
+[shadow_due.pointer_dereference.3] line 8 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[shadow_due.pointer_dereference.4] line 8 dereference failure: dead object in g->As: SUCCESS
+[shadow_due.pointer_dereference.5] line 8 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[shadow_due.pointer_dereference.6] line 8 dereference failure: invalid integer address in g->As: SUCCESS
+[shadow_due.pointer_dereference.7] line 8 dereference failure: pointer NULL in g->beta: SUCCESS
+[shadow_due.pointer_dereference.8] line 8 dereference failure: pointer invalid in g->beta: SUCCESS
+[shadow_due.pointer_dereference.9] line 8 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[shadow_due.pointer_dereference.10] line 8 dereference failure: dead object in g->beta: SUCCESS
+[shadow_due.pointer_dereference.11] line 8 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[shadow_due.pointer_dereference.12] line 8 dereference failure: invalid integer address in g->beta: SUCCESS
+[shadow_due.pointer_dereference.13] line 8 dereference failure: pointer NULL in g->last: SUCCESS
+[shadow_due.pointer_dereference.14] line 8 dereference failure: pointer invalid in g->last: SUCCESS
+[shadow_due.pointer_dereference.15] line 8 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[shadow_due.pointer_dereference.16] line 8 dereference failure: dead object in g->last: SUCCESS
+[shadow_due.pointer_dereference.17] line 8 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[shadow_due.pointer_dereference.18] line 8 dereference failure: invalid integer address in g->last: SUCCESS
+[shadow_due.pointer_dereference.19] line 8 dereference failure: pointer NULL in g->last: SUCCESS
+[shadow_due.pointer_dereference.20] line 8 dereference failure: pointer invalid in g->last: SUCCESS
+[shadow_due.pointer_dereference.21] line 8 dereference failure: deallocated dynamic object in g->last: SUCCESS
+[shadow_due.pointer_dereference.22] line 8 dereference failure: dead object in g->last: SUCCESS
+[shadow_due.pointer_dereference.23] line 8 dereference failure: pointer outside object bounds in g->last: SUCCESS
+[shadow_due.pointer_dereference.24] line 8 dereference failure: invalid integer address in g->last: SUCCESS
+[shadow_due.pointer_dereference.25] line 8 dereference failure: pointer NULL in g->beta: SUCCESS
+[shadow_due.pointer_dereference.26] line 8 dereference failure: pointer invalid in g->beta: SUCCESS
+[shadow_due.pointer_dereference.27] line 8 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[shadow_due.pointer_dereference.28] line 8 dereference failure: dead object in g->beta: SUCCESS
+[shadow_due.pointer_dereference.29] line 8 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[shadow_due.pointer_dereference.30] line 8 dereference failure: invalid integer address in g->beta: SUCCESS
+[shadow_due.pointer_dereference.31] line 8 dereference failure: pointer NULL in g->As: SUCCESS
+[shadow_due.pointer_dereference.32] line 8 dereference failure: pointer invalid in g->As: SUCCESS
+[shadow_due.pointer_dereference.33] line 8 dereference failure: deallocated dynamic object in g->As: SUCCESS
+[shadow_due.pointer_dereference.34] line 8 dereference failure: dead object in g->As: SUCCESS
+[shadow_due.pointer_dereference.35] line 8 dereference failure: pointer outside object bounds in g->As: SUCCESS
+[shadow_due.pointer_dereference.36] line 8 dereference failure: invalid integer address in g->As: SUCCESS
+[shadow_due.pointer_dereference.37] line 8 dereference failure: pointer NULL in g->Ws: SUCCESS
+[shadow_due.pointer_dereference.38] line 8 dereference failure: pointer invalid in g->Ws: SUCCESS
+[shadow_due.pointer_dereference.39] line 8 dereference failure: deallocated dynamic object in g->Ws: SUCCESS
+[shadow_due.pointer_dereference.40] line 8 dereference failure: dead object in g->Ws: SUCCESS
+[shadow_due.pointer_dereference.41] line 8 dereference failure: pointer outside object bounds in g->Ws: SUCCESS
+[shadow_due.pointer_dereference.42] line 8 dereference failure: invalid integer address in g->Ws: SUCCESS
+
+fw/guard.c function top
+[top.pointer_dereference.1] line 3 dereference failure: pointer NULL in g->beta: SUCCESS
+[top.pointer_dereference.2] line 3 dereference failure: pointer invalid in g->beta: SUCCESS
+[top.pointer_dereference.3] line 3 dereference failure: deallocated dynamic object in g->beta: SUCCESS
+[top.pointer_dereference.4] line 3 dereference failure: dead object in g->beta: SUCCESS
+[top.pointer_dereference.5] line 3 dereference failure: pointer outside object bounds in g->beta: SUCCESS
+[top.pointer_dereference.6] line 3 dereference failure: invalid integer address in g->beta: SUCCESS
+
+verify/cbmc_guard.c function main
+[main.array_bounds.1] line 19 array 'a'.C upper bound in a.C[(signed long int)j]: SUCCESS
+[main.array_bounds.2] line 19 array 'a'.first upper bound in a.first[(signed long int)j]: SUCCESS
+[main.array_bounds.3] line 19 array 'a'.A upper bound in a.A[(signed long int)j]: SUCCESS
+[main.assertion.1] line 20 assertion a.e < ADV_M: SUCCESS
+[main.array_bounds.4] line 21 array 'a'.C upper bound in a.C[(signed long int)j]: SUCCESS
+[main.assertion.2] line 21 assertion a.C[j] <= BIT(46): SUCCESS
+
+** 0 of 981 failed (1 iterations)
+VERIFICATION SUCCESSFUL

@@ -1,0 +1,13 @@
+core,part,code,ram
+m0plus,advisor,1436.0,840.0
+m0plus,direct,2052.0,0.0
+m0plus,guard,1974.0,88.0
+m0plus,merkle,0.0,740.0
+m3,advisor,1188.0,840.0
+m3,direct,1896.0,0.0
+m3,guard,1520.0,88.0
+m3,merkle,0.0,740.0
+m4,advisor,1152.0,840.0
+m4,direct,1932.0,0.0
+m4,guard,1528.0,88.0
+m4,merkle,0.0,740.0
